@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-26",
+ "dilemmas": [
+  {
+   "id": "m-0222",
+   "kind": "moral",
+   "fr": {
+    "title": "La partie de cartes",
+    "scenario": "Ton fils de sept ans adore jouer aux cartes avec toi et déteste perdre. Depuis trois dimanches, il perd, et chaque défaite finit en larmes et en soirée gâchée. Ce soir, il a quelques mauvaises cartes en main et tu pourrais, sans qu'il le voie, jouer un peu moins bien. Il croit que tu joues toujours à fond, et il en est fier.",
+    "a": "Tu le laisses gagner, discrètement",
+    "b": "Tu joues à fond, comme toujours",
+    "argsA": [
+     "À sept ans, une victoire de temps en temps donne envie de rejouer ; quatre défaites de suite donnent envie d'arrêter.",
+     "Un petit mensonge de jeu n'a jamais abîmé personne, et la soirée se finit en rires."
+    ],
+    "argsB": [
+     "Il est fier que tu joues à fond ; ce qu'il gagnerait ce soir, c'est une victoire qui ne vaut rien.",
+     "Apprendre à perdre se fait contre quelqu'un qui joue vraiment, pas contre un adulte qui fait semblant."
+    ],
+    "philo": "Éthique du care : protéger la joie de l'enfant. Déontologie et vertus : ne pas tricher, même pour faire plaisir."
+   },
+   "en": {
+    "title": "The card game",
+    "scenario": "Your seven-year-old loves playing cards with you and hates losing. For three Sundays he has lost, and every defeat ends in tears and a ruined evening. Tonight he holds a few bad cards and you could, without him noticing, play a little worse. He believes you always play your best, and he is proud of it.",
+    "a": "You let him win, quietly",
+    "b": "You play your best, as always",
+    "argsA": [
+     "At seven, a win now and then makes you want to play again; four losses in a row make you want to quit.",
+     "A little game-table fib never hurt anyone, and the evening ends in laughter."
+    ],
+    "argsB": [
+     "He is proud that you play for real; what he would win tonight is a victory worth nothing.",
+     "Learning to lose happens against someone who really plays, not against an adult pretending."
+    ],
+    "philo": "Ethics of care: protecting the child's joy. Deontology and virtue: no cheating, even to please."
+   }
+  },
+  {
+   "id": "v-0220",
+   "kind": "vie",
+   "fr": {
+    "title": "Supprimer les réseaux",
+    "scenario": "Tu passes environ trois heures par jour sur les réseaux sociaux et tu en sors souvent de mauvaise humeur. Mais c'est là que tu suis tes amis, les sorties du quartier et l'actualité de ton club. Tu envisages de tout supprimer.",
+    "a": "Tu supprimes tes comptes",
+    "b": "Tu gardes tes comptes en limitant ton temps",
+    "argsA": [
+     "Trois heures par jour, c'est presque un mi-temps ; aucune limite ne tient face à des applis conçues pour ça.",
+     "Les vrais amis te préviendront par message ; le reste, tu ne le regretteras pas."
+    ],
+    "argsB": [
+     "Tout supprimer, c'est te couper de ta vie sociale pour un problème de dosage.",
+     "Une limite quotidienne garde l'utile et coupe l'excès."
+    ]
+   },
+   "en": {
+    "title": "Deleting social media",
+    "scenario": "You spend about three hours a day on social media and often come away in a bad mood. But that is where you follow your friends, local events and news from your club. You are thinking of deleting everything.",
+    "a": "You delete your accounts",
+    "b": "You keep them and limit your time",
+    "argsA": [
+     "Three hours a day is almost a part-time job; no limit holds against apps designed for this.",
+     "Real friends will message you; the rest you will not miss."
+    ],
+    "argsB": [
+     "Deleting everything cuts you off from your social life over a question of dosage.",
+     "A daily limit keeps what is useful and cuts the excess."
+    ]
+   }
+  },
+  {
+   "id": "l-0220",
+   "kind": "leger",
+   "fr": {
+    "title": "Le prix du cadeau",
+    "scenario": "Chaque cadeau que tu reçois est accompagné de son prix exact, dit à voix haute. Ou chaque cadeau que tu offres est noté sur dix, devant tout le monde.",
+    "a": "Le prix de chaque cadeau reçu",
+    "b": "Une note sur dix pour chaque cadeau offert"
+   },
+   "en": {
+    "title": "The price of the gift",
+    "scenario": "Every gift you receive comes with its exact price, said out loud. Or every gift you give is rated out of ten, in front of everyone.",
+    "a": "The price of every gift you get",
+    "b": "A score out of ten for every gift you give"
+   }
+  }
+ ]
+}
