@@ -47,11 +47,24 @@ export async function submit(dilemmaId, choice) {
   try {
     await batch.commit();
   } catch (error) {
-    // Les règles refusent un second vote du même utilisateur anonyme sur le même dilemme.
-    if (error && error.code === "permission-denied") throw new AlreadyVoted();
+    if (error && error.code === "permission-denied" && (await alreadyVoted(db, id, dilemmaId))) throw new AlreadyVoted();
     throw error;
   }
   return fetchResult(dilemmaId);
+}
+
+/// Ce que veut dire un vote refusé par le serveur. Le refus seul ne prouve rien : les règles refusent un second vote,
+/// mais App Check ou une autre règle refusent aussi. « Déjà voté » seulement si le vote existe sur le serveur.
+/// Même table dans l'app (VoteRefusal, VoteService.swift).
+async function alreadyVoted(db, id, dilemmaId) {
+  try {
+    return (await sdk.getDoc(sdk.doc(db, "votes", `${id}_${dilemmaId}`))).exists();
+  } catch (error) {
+    if (!error || error.code !== "permission-denied") return false;
+    // Relecture refusée elle aussi : règles d'avant la relecture du vote, ou serveur fermé à ce site. Les compteurs
+    // publics tranchent : s'ils se lisent, les anciennes règles ne refusaient un vote que parce qu'il existait déjà.
+    return fetchResult(dilemmaId).then(() => true, () => false);
+  }
 }
 
 /// Somme des 8 shards. Lecture publique, sans connexion.
