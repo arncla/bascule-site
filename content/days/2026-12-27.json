@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-27",
+ "dilemmas": [
+  {
+   "id": "m-0223",
+   "kind": "moral",
+   "fr": {
+    "title": "Les notes de frais",
+    "scenario": "Tu partages un bureau avec un collègue sympathique, père de trois enfants, qui gonfle chaque mois ses notes de frais de trente ou quarante francs : un taxi inventé, un repas arrondi. Rien d'énorme, mais régulier. Ce matin, ta responsable te demande en privé si tu as remarqué quelque chose d'anormal dans les frais de l'équipe.",
+    "a": "Tu dis ce que tu as vu",
+    "b": "Tu réponds que tu n'as rien remarqué",
+    "argsA": [
+     "On t'a posé une question directe ; mentir à ta responsable pour couvrir une fraude, même petite, fait de toi un complice.",
+     "Trente francs par mois pendant des années, c'est un vol qui finit par être découvert, et plus tard il sera licencié au lieu d'être recadré."
+    ],
+    "argsB": [
+     "Quarante francs de taxi n'ont jamais ruiné une entreprise ; un père de trois enfants licencié, si.",
+     "Ce n'est pas ton rôle de surveiller tes collègues ; si la direction veut contrôler, elle a les factures."
+    ],
+    "philo": "La déontologie refuse le mensonge demandé, le conséquentialisme compare quarante francs à un licenciement, l'éthique du care pense aux trois enfants."
+   },
+   "en": {
+    "title": "The expense claims",
+    "scenario": "You share an office with a likeable colleague, father of three, who pads his expense claims every month by thirty or forty: an invented taxi, a rounded-up meal. Nothing huge, but regular. This morning your manager asks you privately whether you have noticed anything unusual in the team's expense claims lately.",
+    "a": "You say what you have seen",
+    "b": "You answer that you noticed nothing",
+    "argsA": [
+     "You were asked a direct question; lying to your manager to cover a fraud, however small, makes you an accomplice.",
+     "Thirty a month for years is theft that eventually gets found, and later he will be fired instead of corrected."
+    ],
+    "argsB": [
+     "Forty worth of taxi never ruined a company; a father of three being fired does ruin a family.",
+     "It is not your job to police colleagues; if management wants to check, it has the receipts."
+    ],
+    "philo": "Deontology refuses the lie being asked of you, consequentialism compares forty to a dismissal, care ethics thinks of the three children."
+   }
+  },
+  {
+   "id": "v-0221",
+   "kind": "vie",
+   "fr": {
+    "title": "Le chalet entre amis",
+    "scenario": "Avec trois amis, vous pourriez acheter ensemble un petit chalet en montagne. Chacun mettrait une part égale de ses économies et vous partageriez les week-ends. L'idée te tente, mais tu as déjà vu des amitiés se briser pour moins que ça.",
+    "a": "Tu achètes le chalet avec eux",
+    "b": "Tu déclines, vous louerez au besoin",
+    "argsA": [
+     "Un lieu à vous, c'est des années de souvenirs que la location n'offre pas.",
+     "Avec un contrat clair dès le départ, la plupart des désaccords se règlent."
+    ],
+    "argsB": [
+     "L'argent et les plannings partagés finissent souvent par user les amitiés.",
+     "Louer coûte plus cher à la longue, mais ne t'enchaîne à personne."
+    ]
+   },
+   "en": {
+    "title": "The chalet with friends",
+    "scenario": "With three friends, you could buy a small mountain chalet together. Each would put in an equal share of their savings and you would split the weekends. The idea tempts you, but you have seen friendships break over less.",
+    "a": "You buy the chalet with them",
+    "b": "You decline and rent when needed",
+    "argsA": [
+     "A place of your own means years of memories that renting does not give.",
+     "With a clear contract from the start, most disagreements can be settled."
+    ],
+    "argsB": [
+     "Shared money and shared calendars often end up wearing friendships down.",
+     "Renting costs more in the long run but ties you to no one."
+    ]
+   }
+  },
+  {
+   "id": "l-0221",
+   "kind": "leger",
+   "fr": {
+    "title": "Premiers rendez-vous",
+    "scenario": "Tous tes premiers rendez-vous amoureux, au choix : chaperonnés par ton dentiste, qui prend des notes. Ou accompagnés d'un violoniste qui ne joue que des airs tristes.",
+    "a": "Chaperonnés par ton dentiste",
+    "b": "Un violoniste, airs tristes uniquement"
+   },
+   "en": {
+    "title": "First dates",
+    "scenario": "All your first dates, your pick: chaperoned by your dentist, who takes notes. Or accompanied by a violinist who only plays sad tunes.",
+    "a": "Chaperoned by your dentist",
+    "b": "A violinist, sad tunes only"
+   }
+  }
+ ]
+}
