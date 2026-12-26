@@ -31,8 +31,8 @@
 </header>
 
 <main class="wrap prose" id="contenu">
-  <p class="updated">Dernière mise à jour : 30 octobre 2026</p>
-  <p>Bascule se joue sans compte : pas d'inscription, pas d'e-mail, pas de nom. Cette page explique ce que l'app iPhone et ce site traitent quand même, pourquoi, et chez qui.</p>
+  <p class="updated">Dernière mise à jour : 10 décembre 2026</p>
+  <p>Bascule se joue sans compte : pas d'inscription, pas d'e-mail, pas de nom. Cette page explique ce que les apps iPhone et Android et ce site traitent quand même, pourquoi, et chez qui.</p>
 
   <h2>En bref</h2>
   <ul>
@@ -47,11 +47,11 @@
 
   <h2>Les votes</h2>
   <p>Au premier vote, l'app ou le site crée un identifiant anonyme avec Firebase Authentication, un service de Google. Chaque vote est ensuite enregistré dans Cloud Firestore (Google), dans un centre de données situé à Zurich, avec quatre informations : cet identifiant anonyme, le dilemme concerné, ton choix (A ou B) et l'heure du vote.</p>
-  <p>Ces données servent à deux choses : refuser un second vote sur le même dilemme et calculer les pourcentages mondiaux, qui ne contiennent que des totaux. L'identifiant n'est relié à aucun nom, aucune adresse e-mail ni aucun compte. Il reste sur ton iPhone (dans l'app) ou dans ton navigateur (sur le site) : si tu supprimes l'app ou les données du site, plus personne ne peut rattacher tes votes passés à toi. Ils restent dans les totaux.</p>
+  <p>Ces données servent à deux choses : refuser un second vote sur le même dilemme et calculer les pourcentages mondiaux, qui ne contiennent que des totaux. L'identifiant n'est relié à aucun nom, aucune adresse e-mail ni aucun compte. Il reste sur ton téléphone (dans l'app) ou dans ton navigateur (sur le site) : si tu supprimes l'app ou les données du site, plus personne ne peut rattacher tes votes passés à toi. Ils restent dans les totaux.</p>
   <p>Les votes sont conservés tant que Bascule existe, puisqu'ils forment les pourcentages publiés. Base : notre intérêt légitime à faire fonctionner le jeu que tu utilises.</p>
 
   <h2>Ce qui reste sur ton appareil</h2>
-  <p>Dans l'app, tes votes, ta série, ta boussole, tes statistiques, tes bonus et l'heure de ton rappel sont stockés sur ton iPhone. La boussole est calculée sur place et n'est jamais envoyée. Le rappel quotidien est une notification locale : aucun serveur ne l'envoie.</p>
+  <p>Dans l'app, tes votes, ta série, ta boussole, tes statistiques, tes bonus et l'heure de ton rappel sont stockés sur ton téléphone. La boussole est calculée sur place et n'est jamais envoyée. Le rappel quotidien est une notification locale : aucun serveur ne l'envoie.</p>
   <p>Sur le site, ton navigateur garde la liste des dilemmes votés et leur dernier résultat connu, pour te les réafficher quand tu reviens. Rien de cela n'est envoyé.</p>
 
   <h2>Les propositions de dilemmes</h2>
@@ -61,19 +61,20 @@
   <p>L'app gratuite affiche une bannière sous les résultats et propose de courtes vidéos pour débloquer des dilemmes bonus. Elles sont fournies par Google AdMob.</p>
   <ul>
     <li>En Suisse, dans l'Espace économique européen et au Royaume-Uni, un formulaire de consentement de Google te demande ton choix avant toute publicité personnalisée. Tu peux le modifier à tout moment dans les Réglages de l'app.</li>
-    <li>Après ton premier vote, iOS te demande si Bascule peut suivre ton activité. Si tu refuses, l'identifiant publicitaire de ton iPhone n'est pas transmis.</li>
+    <li>Sur iPhone, après ton premier vote, iOS te demande si Bascule peut suivre ton activité. Si tu refuses, l'identifiant publicitaire de ton iPhone n'est pas transmis.</li>
+    <li>Sur Android, tu peux réinitialiser ou supprimer ton identifiant publicitaire à tout moment dans les paramètres de ton téléphone (Google, puis Annonces, ou Confidentialité, puis Annonces, selon le modèle).</li>
     <li>Pour afficher et mesurer les publicités et lutter contre la fraude, Google peut traiter ton adresse IP, des informations techniques sur ton appareil, ton identifiant publicitaire si tu l'as autorisé, et tes interactions avec les publicités. Détails dans la <a href="https://policies.google.com/technologies/partner-sites?hl=fr">page de Google sur les applications partenaires</a> et sa <a href="https://policies.google.com/privacy?hl=fr">politique de confidentialité</a>.</li>
   </ul>
   <p>Base : ton consentement pour la publicité personnalisée, notre intérêt légitime pour la publicité non personnalisée. Avec Bascule+, l'app ne charge plus aucune publicité.</p>
 
   <h2>Mesure d'usage dans l'app</h2>
-  <p>L'app envoie à TelemetryDeck (Allemagne) quelques signaux d'usage : un vote, un partage, un bonus débloqué, un achat, une ouverture depuis le widget. Ils sont accompagnés d'un identifiant haché sur ton iPhone, sans ton nom ni ton identifiant publicitaire, et servent uniquement à savoir quelles fonctions sont utilisées. Base : notre intérêt légitime à améliorer l'app.</p>
+  <p>L'app envoie à TelemetryDeck (Allemagne) quelques signaux d'usage : un vote, un partage, un bonus débloqué, un achat, une ouverture depuis le widget. Ils sont accompagnés d'un identifiant haché sur ton téléphone, sans ton nom ni ton identifiant publicitaire, et servent uniquement à savoir quelles fonctions sont utilisées. Base : notre intérêt légitime à améliorer l'app.</p>
 
   <h2>Protection contre les votes truqués</h2>
-  <p>L'app demande à Apple (DeviceCheck), par l'intermédiaire de Firebase App Check, une attestation que les votes viennent bien d'une vraie app Bascule. Cette attestation ne contient aucune donnée qui t'identifie.</p>
+  <p>L'app demande à Apple (DeviceCheck) sur iPhone, ou à Google (Play Integrity) sur Android, par l'intermédiaire de Firebase App Check, une attestation que les votes viennent bien d'une vraie app Bascule. Cette attestation ne contient aucune donnée qui t'identifie.</p>
 
   <h2>Achats</h2>
-  <p>Bascule+ s'achète sur l'App Store. Apple traite le paiement : nous ne recevons ni ton nom, ni ton identifiant Apple, ni tes données de paiement, seulement la confirmation que l'achat est valide.</p>
+  <p>Bascule+ s'achète sur l'App Store ou sur Google Play. Apple ou Google traite le paiement : nous ne recevons ni ton nom, ni ton identifiant Apple ou ton compte Google, ni tes données de paiement, seulement la confirmation que l'achat est valide.</p>
 
   <h2>Ce site</h2>
   <p>Le site est hébergé par GitHub Pages (GitHub, Inc.), qui enregistre l'adresse IP des visiteurs pour la sécurité du service. La police d'écriture est servie par le site lui-même. Le site ne contacte Firebase que lorsque tu votes ou que tu reviens sur un dilemme déjà voté ; ton navigateur garde alors l'identifiant anonyme décrit plus haut, strictement nécessaire au vote.</p>
@@ -85,7 +86,7 @@
   <p>Bascule est destiné aux personnes de 13 ans et plus.</p>
 
   <h2>Tes droits</h2>
-  <p>Tu peux demander l'accès à tes données, leur rectification ou leur suppression, et t'opposer à un traitement, en écrivant à l'adresse de contact. Comme tout est anonyme, nous n'avons aucun moyen de retrouver tes votes à partir de ton nom ou de ton adresse e-mail ; supprimer l'app ou les données du site suffit à couper le lien. Pour la publicité, tes choix se règlent dans les Réglages de l'app et dans ceux de ton iPhone.</p>
+  <p>Tu peux demander l'accès à tes données, leur rectification ou leur suppression, et t'opposer à un traitement, en écrivant à l'adresse de contact. Comme tout est anonyme, nous n'avons aucun moyen de retrouver tes votes à partir de ton nom ou de ton adresse e-mail ; supprimer l'app ou les données du site suffit à couper le lien. Pour la publicité, tes choix se règlent dans les Réglages de l'app et dans ceux de ton téléphone.</p>
   <p>Tu peux aussi t'adresser au Préposé fédéral à la protection des données et à la transparence (PFPDT) ou, si tu vis dans l'Union européenne, à l'autorité de protection des données de ton pays.</p>
 
   <h2>Changements</h2>
