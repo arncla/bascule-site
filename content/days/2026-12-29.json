@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-29",
+ "dilemmas": [
+  {
+   "id": "m-0225",
+   "kind": "moral",
+   "fr": {
+    "title": "La caméra qui reconnaît les visages",
+    "scenario": "Tu gères une petite épicerie qui perd chaque mois des centaines de francs en vols. Un fournisseur te propose un système de caméras qui reconnaît les visages des personnes déjà prises à voler et t'alerte quand elles entrent. Il est légal dans ton pays, pas cher, et il filme tous tes clients pour fonctionner.",
+    "a": "Tu installes le système",
+    "b": "Tu refuses et tu gardes des caméras ordinaires",
+    "argsA": [
+     "Les vols menacent ta survie et celle de tes employés ; tu as le droit de savoir qui t'a déjà volé.",
+     "Les clients honnêtes ne sont pas visés ; leur visage est filmé, pas fiché."
+    ],
+    "argsB": [
+     "Pour attraper dix voleurs, tu transformes mille clients en suspects scannés à chaque visite.",
+     "Un système qui se trompe une fois, c'est un innocent humilié devant tout le magasin."
+    ],
+    "philo": "Le conséquentialisme compare les vols évités à l'intimité perdue, la déontologie refuse de traiter chaque client en suspect, le contractualisme demande si les clients l'accepteraient."
+   },
+   "en": {
+    "title": "The camera that knows faces",
+    "scenario": "You run a small grocery that loses hundreds every month to theft. A supplier offers you a camera system that recognises the faces of people previously caught stealing and alerts you when they walk in. It is legal in your country, cheap, and it films every customer in order to work.",
+    "a": "You install the system",
+    "b": "You refuse and keep ordinary cameras",
+    "argsA": [
+     "The thefts threaten your survival and your employees'; you have the right to know who has stolen from you before.",
+     "Honest customers are not targeted; their faces are filmed, not filed."
+    ],
+    "argsB": [
+     "To catch ten thieves, you turn a thousand customers into suspects scanned on every visit.",
+     "A system that gets it wrong once means an innocent person humiliated in front of the whole shop."
+    ],
+    "philo": "Consequentialism weighs thefts avoided against privacy lost, deontology refuses to treat every customer as a suspect, contractualism asks whether customers would agree."
+   }
+  },
+  {
+   "id": "v-0223",
+   "kind": "vie",
+   "fr": {
+    "title": "Un an sans téléphone",
+    "scenario": "Une étude te propose un marché : vivre un an sans smartphone, avec un vieux téléphone à touches pour appeler et envoyer des SMS, contre cinq cents francs par mois. Ordinateur autorisé à la maison. Tes amis organisent tout sur des groupes de discussion, et tu adores tes photos.",
+    "a": "Tu signes pour un an",
+    "b": "Tu gardes ton smartphone",
+    "argsA": [
+     "Six mille francs, un an de vraie attention, et tes amis t'appelleront pour de vrai.",
+     "Tout ce qui compte passe par l'ordinateur le soir ; le reste, c'est du défilement."
+    ],
+    "argsB": [
+     "Rater chaque plan, chaque blague, chaque photo pendant un an, c'est cher payé pour six mille francs.",
+     "Le téléphone, c'est aussi le train, la carte, la banque et la musique ; sans lui, la vie devient compliquée."
+    ]
+   },
+   "en": {
+    "title": "A year without a phone",
+    "scenario": "A study offers you a deal: live one year without a smartphone, with an old button phone for calls and texts, for five hundred a month. Computer allowed at home. Your friends organise everything in group chats, and you love your photos.",
+    "a": "You sign up for a year",
+    "b": "You keep your smartphone",
+    "argsA": [
+     "Six thousand, a year of real attention, and your friends will actually call you.",
+     "Everything that matters goes through the computer at night; the rest is scrolling."
+    ],
+    "argsB": [
+     "Missing every plan, every joke, every photo for a year is a high price for six thousand.",
+     "The phone is also the train, the map, the bank and the music; without it, life gets complicated."
+    ]
+   }
+  },
+  {
+   "id": "l-0223",
+   "kind": "leger",
+   "fr": {
+    "title": "Cloche-pied ou danse",
+    "scenario": "Tu traverses tous les passages piétons à cloche-pied, ou tu descends de voiture danser trente secondes à chaque feu rouge.",
+    "a": "Les passages piétons à cloche-pied",
+    "b": "Trente secondes de danse à chaque feu rouge"
+   },
+   "en": {
+    "title": "Hop or dance",
+    "scenario": "You cross every pedestrian crossing hopping on one foot, or you get out of the car to dance for thirty seconds at every red light.",
+    "a": "Hopping across every crossing",
+    "b": "Thirty seconds of dancing at every red light"
+   }
+  }
+ ]
+}
