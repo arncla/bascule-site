@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-31",
+ "dilemmas": [
+  {
+   "id": "m-0219",
+   "kind": "moral",
+   "fr": {
+    "title": "La prière avant le match",
+    "scenario": "Tu entraînes une équipe de juniors depuis six ans. Avant chaque match, l'équipe se tient par les épaules et un joueur dit une courte prière, une tradition née bien avant toi. Cette saison, deux nouvelles familles demandent qu'elle disparaisse : leurs fils ne croient pas et se sentent à part. La moitié des parents veut la garder.",
+    "a": "Tu gardes la prière",
+    "b": "Tu la remplaces par un moment silencieux",
+    "argsA": [
+     "Une tradition qui soude une équipe depuis des années ne se supprime pas sur demande de deux familles.",
+     "Personne n'est obligé de prier ; se tenir par les épaules en silence pendant que d'autres prient, c'est déjà du respect."
+    ],
+    "argsB": [
+     "Un club de sport accueille tout le monde ; le jour où un enfant se sent à part, la tradition a perdu son sens.",
+     "Un silence partagé garde la force du rituel sans imposer une croyance à ceux qui ne l'ont pas."
+    ],
+    "philo": "Le contractualisme cherche la règle que chaque famille pourrait accepter, l'éthique des vertus la loyauté à une tradition vivante, la déontologie l'égalité entre les enfants."
+   },
+   "en": {
+    "title": "The prayer before the match",
+    "scenario": "You have coached a youth team for six years. Before every match, the team stands arm in arm and one player says a short prayer, a tradition that began long before you. This season two new families ask for it to go: their sons do not believe and feel set apart. Half the parents want to keep it.",
+    "a": "You keep the prayer",
+    "b": "You replace it with a moment of silence",
+    "argsA": [
+     "A tradition that has bonded a team for years is not dropped at the request of two families.",
+     "Nobody has to pray; standing arm in arm in silence while others pray is already respect."
+    ],
+    "argsB": [
+     "A sports club welcomes everyone; the day one child feels set apart, the tradition has lost its meaning.",
+     "A shared silence keeps the power of the ritual without imposing a belief on those who do not hold it."
+    ],
+    "philo": "Contractualism looks for the rule every family could accept, virtue ethics for loyalty to a living tradition, deontology for equality between the children."
+   }
+  },
+  {
+   "id": "v-0225",
+   "kind": "vie",
+   "fr": {
+    "title": "Première classe seul ou éco à deux",
+    "scenario": "Tu gagnes un voyage de dix jours au bout du monde : un billet en première classe et un hôtel de luxe pour une personne, ou deux billets en classe économique et un hôtel correct pour deux. Ton partenaire a des vacances à ces dates, et il adore voyager.",
+    "a": "Le luxe, seul",
+    "b": "L'économique, à deux",
+    "argsA": [
+     "Dix jours de pur luxe, une fois dans ta vie ; ton partenaire comprendra, c'est ton lot.",
+     "Voyager seul, c'est aussi des vacances de son couple, et ça fait du bien à tout le monde."
+    ],
+    "argsB": [
+     "Un souvenir à deux vaut plus qu'un lit king size pour toi seul.",
+     "Partir sans lui, c'est dix jours de photos qu'il regardera en serrant les dents."
+    ]
+   },
+   "en": {
+    "title": "First class alone or economy together",
+    "scenario": "You win a ten-day trip to the other side of the world: one first-class ticket and a luxury hotel for one person, or two economy tickets and a decent hotel for two. Your partner has holidays on those dates, and loves travelling.",
+    "a": "Luxury, alone",
+    "b": "Economy, together",
+    "argsA": [
+     "Ten days of pure luxury, once in your life; your partner will understand, it is your prize.",
+     "Travelling alone is also a holiday from your relationship, and that does everyone good."
+    ],
+    "argsB": [
+     "A memory for two is worth more than a king-size bed for you alone.",
+     "Leaving without him means ten days of photos he will look at through gritted teeth."
+    ]
+   }
+  },
+  {
+   "id": "l-0225",
+   "kind": "leger",
+   "fr": {
+    "title": "Doublé par ton oncle",
+    "scenario": "Tous tes films sont doublés par ton oncle, toutes les voix. Ou chaque partie de jeu vidéo est retransmise en direct sur l'écran géant de la gare.",
+    "a": "Tous les films doublés par ton oncle",
+    "b": "Tes parties diffusées à la gare"
+   },
+   "en": {
+    "title": "Dubbed by your uncle",
+    "scenario": "Every film you watch is dubbed by your uncle, all the voices. Or every video game session is streamed live on the giant screen at the train station.",
+    "a": "Every film dubbed by your uncle",
+    "b": "Your games streamed at the station"
+   }
+  }
+ ]
+}
