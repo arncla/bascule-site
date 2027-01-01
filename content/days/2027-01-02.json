@@ -1,0 +1,87 @@
+{
+ "date": "2027-01-02",
+ "dilemmas": [
+  {
+   "id": "m-0228",
+   "kind": "moral",
+   "fr": {
+    "title": "Les messages de ton fils",
+    "scenario": "Ton fils de treize ans passe ses soirées à échanger avec quelqu'un qu'il dit avoir rencontré dans un jeu en ligne. Il rit, puis se ferme dès que tu approches. Rien de précis ne t'inquiète, sauf ton instinct. Son téléphone est sur la table de la cuisine, déverrouillé, et il est sous la douche pour dix minutes.",
+    "a": "Tu lis ses messages",
+    "b": "Tu lui parles, sans lire",
+    "argsA": [
+     "À treize ans, sa sécurité passe avant son intimité ; si c'est un adulte de l'autre côté, dix minutes changent tout.",
+     "Tu n'espionnes pas pour le contrôler, tu vérifies parce que tu en réponds."
+    ],
+    "argsB": [
+     "Un enfant qu'on a lu en cachette ne confie plus rien ; tu gagnes dix minutes et tu perds des années.",
+     "Si ton instinct dit vrai, c'est la parole qui le protégera, pas ta lecture en douce."
+    ],
+    "philo": "Le paternalisme protecteur du conséquentialisme affronte le respect de l'autonomie naissante cher à la déontologie ; l'éthique du care demande ce qui préserve le lien."
+   },
+   "en": {
+    "title": "Your son's messages",
+    "scenario": "Your thirteen-year-old spends his evenings messaging someone he says he met in an online game. He laughs, then shuts down the moment you come near. Nothing specific worries you, except your instinct. His phone is lying on the kitchen table, unlocked, and he is in the shower for ten minutes.",
+    "a": "You read his messages",
+    "b": "You talk to him, without reading",
+    "argsA": [
+     "At thirteen his safety comes before his privacy; if there is an adult on the other end, ten minutes change everything.",
+     "You are not spying to control him, you are checking because you are responsible for him."
+    ],
+    "argsB": [
+     "A child who has been read in secret confides nothing anymore; you gain ten minutes and lose years.",
+     "If your instinct is right, talking will protect him, not reading behind his back."
+    ],
+    "philo": "The protective paternalism of consequentialism meets the respect for budding autonomy dear to deontology; care ethics asks what preserves the bond."
+   }
+  },
+  {
+   "id": "v-0227",
+   "kind": "vie",
+   "fr": {
+    "title": "Indépendant ou salarié",
+    "scenario": "Graphiste salarié depuis six ans, tu as assez de demandes de clients pour te mettre à ton compte. Tu pourrais gagner davantage et choisir tes projets, mais sans congés payés, sans chômage, et avec des mois creux.",
+    "a": "Tu te mets à ton compte",
+    "b": "Tu restes salarié",
+    "argsA": [
+     "Des clients qui viennent déjà à toi, c'est le meilleur moment pour te lancer.",
+     "Choisir tes projets et tes horaires change la façon dont tu vis ton métier."
+    ],
+    "argsB": [
+     "Les congés payés et la protection sociale valent plus qu'on ne le croit, surtout les mauvais mois.",
+     "Le salariat te laisse le temps de créer au lieu de courir après les factures."
+    ]
+   },
+   "en": {
+    "title": "Freelance or employed",
+    "scenario": "You have been an employed graphic designer for six years and get enough client requests to go freelance. You could earn more and choose your projects, but with no paid holidays, no unemployment cover and some lean months.",
+    "a": "You go freelance",
+    "b": "You stay employed",
+    "argsA": [
+     "Clients already coming to you: that is the best time to make the jump.",
+     "Choosing your projects and hours changes how you live your work."
+    ],
+    "argsB": [
+     "Paid holidays and social security are worth more than you think, especially in bad months.",
+     "Being employed leaves you time to create instead of chasing invoices."
+    ]
+   }
+  },
+  {
+   "id": "l-0227",
+   "kind": "leger",
+   "fr": {
+    "title": "Poubelle ou poulet",
+    "scenario": "Tu peux te téléporter n'importe où, mais tu arrives toujours dans une poubelle. Ou tu peux voler, mais seulement en battant des bras très fort, comme un poulet.",
+    "a": "La téléportation, arrivée en poubelle",
+    "b": "Voler en battant des bras comme un poulet"
+   },
+   "en": {
+    "title": "Bin or chicken",
+    "scenario": "You can teleport anywhere, but you always land in a bin. Or you can fly, but only by flapping your arms very hard, like a chicken.",
+    "a": "Teleporting, landing in a bin",
+    "b": "Flying by flapping like a chicken"
+   }
+  }
+ ]
+}
