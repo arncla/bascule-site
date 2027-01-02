@@ -1,0 +1,87 @@
+{
+ "date": "2027-01-03",
+ "dilemmas": [
+  {
+   "id": "m-0229",
+   "kind": "moral",
+   "fr": {
+    "title": "Le cadeau du fournisseur",
+    "scenario": "Un fournisseur avec qui tu travailles depuis des années t'envoie pour les fêtes un coffret qui vaut environ trois cents francs, livré chez toi. La règle de ton entreprise impose de déclarer tout cadeau au-dessus de cinquante francs et, en général, de le rendre. Personne au bureau n'est au courant, et le fournisseur n'attend rien de précis.",
+    "a": "Tu le gardes sans rien dire",
+    "b": "Tu le déclares et tu le rends",
+    "argsA": [
+     "C'est un remerciement pour des années de travail correct, pas un pot-de-vin ; la règle vise les arrangements, pas les attentions.",
+     "Le rendre vexe un partenaire fiable pour un principe que personne ne t'a demandé d'appliquer."
+    ],
+    "argsB": [
+     "La règle existe précisément parce que chacun juge son propre cadeau innocent.",
+     "Le jour où tu devras choisir entre deux fournisseurs, ce coffret pèsera sans que tu t'en rendes compte."
+    ],
+    "philo": "La déontologie applique la règle sans examiner l'intention, le conséquentialisme cherche l'influence réelle, l'éthique des vertus demande ce que ferait une personne intègre."
+   },
+   "en": {
+    "title": "The supplier's gift",
+    "scenario": "A supplier you have worked with for years sends you a hamper worth about three hundred for the holidays, delivered to your home. Your company's rule requires declaring any gift above fifty and, as a rule, returning it. Nobody at the office knows, and the supplier expects nothing in particular.",
+    "a": "You keep it and say nothing",
+    "b": "You declare it and send it back",
+    "argsA": [
+     "It is a thank-you for years of fair dealing, not a bribe; the rule targets arrangements, not courtesies.",
+     "Returning it offends a reliable partner over a principle nobody asked you to apply."
+    ],
+    "argsB": [
+     "The rule exists precisely because everyone judges their own gift to be innocent.",
+     "The day you have to choose between two suppliers, that hamper will weigh without you noticing."
+    ],
+    "philo": "Deontology applies the rule without examining the intention, consequentialism looks for the real influence, virtue ethics asks what a person of integrity would do."
+   }
+  },
+  {
+   "id": "v-0228",
+   "kind": "vie",
+   "fr": {
+    "title": "Les quarante ans",
+    "scenario": "Tu fêtes bientôt tes quarante ans. Tu hésites entre une grande fête avec cent invités, collègues et amis d'enfance compris, et un week-end tranquille avec tes cinq amis les plus proches. Le budget est le même.",
+    "a": "Une grande fête avec tout le monde",
+    "b": "Un week-end avec tes cinq proches",
+    "argsA": [
+     "Quarante ans, ça n'arrive qu'une fois ; réunir toutes les époques de ta vie, c'est unique.",
+     "Une grande fête crée des souvenirs pour tous, pas seulement pour toi."
+    ],
+    "argsB": [
+     "Avec cent invités, tu ne parles vraiment à personne ; à cinq, tu vis chaque instant.",
+     "Les gens qui comptent vraiment tiennent dans une seule voiture."
+    ]
+   },
+   "en": {
+    "title": "Turning forty",
+    "scenario": "You will soon turn forty. You are torn between a big party with a hundred guests, colleagues and childhood friends included, and a quiet weekend with your five closest friends. The budget is the same.",
+    "a": "A big party with everyone",
+    "b": "A weekend with your five closest",
+    "argsA": [
+     "You turn forty once; bringing every chapter of your life together is unique.",
+     "A big party creates memories for everyone, not just you."
+    ],
+    "argsB": [
+     "With a hundred guests you really talk to no one; with five you live every moment.",
+     "The people who truly matter fit in a single car."
+    ]
+   }
+  },
+  {
+   "id": "l-0228",
+   "kind": "leger",
+   "fr": {
+    "title": "Le 29 février",
+    "scenario": "Ton anniversaire devient férié, mais tombe toujours un dimanche, et tout le pays t'en veut. Ou il tombe le 29 février, mais ce jour-là, même les inconnus t'offrent un cadeau.",
+    "a": "Férié un dimanche, tout le pays t'en veut",
+    "b": "Le 29 février, cadeaux des inconnus"
+   },
+   "en": {
+    "title": "The 29th of February",
+    "scenario": "Your birthday becomes a public holiday, but always on a Sunday, and the whole country resents you. Or it falls on 29 February, but even strangers bring you gifts.",
+    "a": "A Sunday holiday, the country resents you",
+    "b": "29 February, gifts from strangers"
+   }
+  }
+ ]
+}
